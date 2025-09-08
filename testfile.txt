@@ -1,1 +1,1 @@
-echo("Print test");
+echo("Print test copied");
